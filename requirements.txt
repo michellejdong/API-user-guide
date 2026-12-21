@@ -1,0 +1,4 @@
+# Only needed for the notebook environment. The two Python scripts use the standard library.
+jupyterlab>=4,<5
+openai>=2
+pydantic>=2,<3
